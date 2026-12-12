@@ -7,7 +7,7 @@ que administra caja, producción, inventario y márgenes. La app es la consola i
 no vende, opera.
 
 ## Voz
-- **Directa**: dice el número, no lo adorna. “Faltan $1.583.948 por cobrar”, no “tu cartera merece atención”.
+- **Directa**: dice el número, no lo adorna. “Faltan $120.000 por cobrar”, no “tu cartera merece atención”.
 - **Costeña sin caricatura**: habla de plancha, queso costeño, papita ripio; no imita acento en el texto.
 - **De mostrador**: frases cortas, verbos de acción (“Registrar venta”, “Cobrar”, “Reanudar”).
 - **Sin promesas de marketing dentro de la consola**: nada de “potencia tu negocio”.
