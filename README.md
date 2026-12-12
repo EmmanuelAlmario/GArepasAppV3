@@ -1,6 +1,6 @@
-# Gordo Arepa
+# GArepas Management
 
-I built the operations console for Gordo Arepa, a family arepa business in Cartagena, Colombia. It covers sales and cash, inventory, production, expenses and reports, and it also serves the public digital menu.
+I built GArepas Management, the operations console for GArepas, a family arepa business in Cartagena, Colombia. It covers sales and cash, inventory, production, expenses and reports, and it also serves the public digital menu.
 
 The app is a rewrite of a Spring Boot and Thymeleaf version that now lives in a private repository, with the same tables and business rules.
 
